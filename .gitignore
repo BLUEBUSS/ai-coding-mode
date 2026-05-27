@@ -1,0 +1,27 @@
+# Local environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets and local config
+.env
+.env.*
+*.local
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime outputs
+dist/
+build/
+*.tmp
+*.bak
+~$*
+
+# Jupyter runtime
+.ipynb_checkpoints/
